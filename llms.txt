@@ -1,10 +1,10 @@
 # BS15 INSTALADORA S.L.
 
-> Electricista a Carrer de Ca L'Escoda, 15, Bajos A, Vilanova i la Geltrú. BS15 INSTALADORA S.L., amb atenció directa i telèfon de contacte.
+> Electricista a Carrer de Ca L'Escoda, 15, Bajos A, , Vilanova i la Geltrú. BS15 INSTALADORA S.L., amb atenció directa i telèfon de contacte.
 
 Electricista · Vilanova i la Geltrú.
 
-BS15 INSTALADORA S.L. és electricista a Carrer de Ca L'Escoda, 15, Bajos A, a Vilanova i la Geltrú.
+BS15 INSTALADORA S.L. és electricista a Carrer de Ca L'Escoda, 15, Bajos A, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://bs15instaladorasl.vilanovailageltru.info/) — default
-- [Español](https://bs15instaladorasl.vilanovailageltru.info/es/)
-- [English](https://bs15instaladorasl.vilanovailageltru.info/en/)
+- [Català](https://bs15-instaladora-s-l.vilanovailageltru.info/) — default
+- [Español](https://bs15-instaladora-s-l.vilanovailageltru.info/es/)
+- [English](https://bs15-instaladora-s-l.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://bs15instaladorasl.vilanovailageltru.info
-- Sitemap: https://bs15instaladorasl.vilanovailageltru.info/sitemap.xml
+- Home: https://bs15-instaladora-s-l.vilanovailageltru.info
+- Sitemap: https://bs15-instaladora-s-l.vilanovailageltru.info/sitemap.xml

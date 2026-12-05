@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bs15instaladorasl.vilanovailageltru.info/sitemap.xml
+Sitemap: https://bs15-instaladora-s-l.vilanovailageltru.info/sitemap.xml
